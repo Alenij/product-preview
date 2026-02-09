@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+button {
+  font-family: "Montserrat", sans-serif;
+}
+
+h1,
+.price {
+  font-family: "Fraunces", serif;
+}
